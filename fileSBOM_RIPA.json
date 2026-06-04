@@ -1,0 +1,38 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-03-10T15:45:00Z",
+    "component": {
+      "type": "device",
+      "name": "Firewall fascia 1",
+      "version": "v7.2.4",
+      "manufacturer": {
+        "name": "Vendor1",
+        "url": [
+          "https://www.vendor1.com"
+        ],
+        "address": {
+          "country": "US"
+        }
+      }
+    }
+  },
+  "services": [
+    {
+      
+      "name": "Servizio professionale di supporto sistemistico e operativo sulle sedi italiane",
+      "version": "1",
+      "provider": {
+        "name": "Fornitore terzo da definire in fase di autorizzazione al subappalto",
+        "url": [
+          "https://fornitore-da-definire.example.com"
+        ],
+        "address": {
+          "country": "IT"
+        }
+      }
+    }
+  ]
+}

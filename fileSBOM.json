@@ -1,0 +1,105 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2025-10-27T17:15:00Z",
+    "tools": [
+      {
+        "vendor": "Modello",
+        "name": "GenerazioneSBOM",
+        "version": "1.0"
+      }
+    ],
+    "component": {
+      "type": "application",
+      "name": "EsempioApp",
+      "version": "1.0.0",
+      "manufacturer": {
+        "name": "ModelloVendor",
+        "url": ["https://example.com"],
+        "address": {
+          "country": "IT"
+        }
+      }
+    }
+  },
+  "components": [
+    {
+      "type": "device",
+      "name": "FortiGate 600E",
+      "version": "v7.2.4",
+      "manufacturer": {
+        "name": "Fortinet",
+        "url": ["https://www.fortinet.com"],
+        "address": {
+          "country": "US"
+        }
+      },
+      "purl": "pkg:generic/fortinet/fortigate-600e@v7.2.4",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.fortinet.com/products/next-generation-firewall/fortigate-600e"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "name": "Huawei USG6650",
+      "version": "V600R006C00",
+      "manufacturer": {
+        "name": "Huawei",
+        "url": ["https://e.huawei.com"],
+        "address": {
+          "country": "CN"
+        }
+      },
+      "purl": "pkg:generic/huawei/usg6650@V600R006C00",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://e.huawei.com/en/products/security/usg6650"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "name": "FortiSwitch 448F",
+      "version": "v7.2.2",
+      "manufacturer": {
+        "name": "Fortinet",
+        "url": ["https://www.fortinet.com"],
+        "address": {
+          "country": "US"
+        }
+      },
+      "purl": "pkg:generic/fortinet/fortiswitch-448f@v7.2.2",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.fortinet.com/products/switches/fortiswitch-448f"
+        }
+      ]
+    },
+    {
+      "type": "device",
+      "name": "Huawei S5735-L48P4S-A",
+      "version": "V200R021C00",
+      "manufacturer": {
+        "name": "Huawei",
+        "url": ["https://e.huawei.com"],
+        "address": {
+          "country": "CN"
+        }
+      },
+      "purl": "pkg:generic/huawei/s5735-l48p4s-a@V200R021C00",
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://e.huawei.com/en/products/networking/switches/s5735-l48p4s-a"
+        }
+      ]
+    }
+  ]
+}
